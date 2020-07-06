@@ -1,16 +1,16 @@
 ## 1. Glossary
-1.	User: Person who is the end-user of the system.
-2.	Transaction: A record of money that has moved in and out of accounts.
-3.	Graph: A mathematical representation of a network and it describes the relationship between lines and points.
-4.	Sub-Graph: A sub-set of a graph.
-5.	Visualization: Graphical representation of information and data.
-6.	Sender: A person or account that money moves from.
-7.	Receiver: A person or account that money moves to.
-8.	Amount: The money moved from one account to another account.
-9.	Node: Representation of a point of a network.
-10.	Edge: Representation of a line of a network.
-11.	Open API: API description format for REST APIs. (formerly “Swagger Specification”)
-12.	REST API: An application program interface (API) that uses HTTP requests to GET, PUT, POST and DELETE data. (Representational state transfer)
+1.	**User:** Person who is the end-user of the system.
+2.	**Transaction:** A record of money that has moved in and out of accounts.
+3.	**Graph:** A mathematical representation of a network and it describes the relationship between lines and points.
+4.	**Sub-Graph:** A sub-set of a graph.
+5.	**Visualization:** Graphical representation of information and data.
+6.	**Sender:** A person or account that money moves from.
+7.	**Receiver:** A person or account that money moves to.
+8.	**Amount: **The money moved from one account to another account.
+9.	**Node:** Representation of a point of a network.
+10.	**Edge:** Representation of a line of a network.
+11.	**Open API:** API description format for REST APIs. (formerly “Swagger Specification”)
+12.	**REST API:** An application program interface (API) that uses HTTP requests to GET, PUT, POST and DELETE data. (Representational state transfer)
 
 
 ## 2. Functional Requirements
