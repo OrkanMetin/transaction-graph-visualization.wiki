@@ -7,7 +7,7 @@
 
 📝  [Requirements](https://github.com/OrkanMetin/swe599-transaction-graph-visualization/wiki/Requirements)
 
-📌  [User Scenarios](https://github.com/OrkanMetin/swe599-transaction-graph-visualization/wiki/User-Scenarios)
+📌  [User Guide](https://github.com/OrkanMetin/transaction-graph-visualization/wiki/User-Guide)
 
 🎨 [Mock Ups](https://github.com/OrkanMetin/swe599-transaction-graph-visualization/wiki/Mock-Ups)
 
