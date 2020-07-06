@@ -6,7 +6,7 @@
 5.	**Visualization:** Graphical representation of information and data.
 6.	**Sender:** A person or account that money moves from.
 7.	**Receiver:** A person or account that money moves to.
-8.	**Amount: **The money moved from one account to another account.
+8.	**Amount:** The money moved from one account to another account.
 9.	**Node:** Representation of a point of a network.
 10.	**Edge:** Representation of a line of a network.
 11.	**Open API:** API description format for REST APIs. (formerly “Swagger Specification”)
